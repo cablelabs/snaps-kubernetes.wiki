@@ -1,1 +1,0 @@
-[[images/install-deploy-config-workflow-1.png]]
