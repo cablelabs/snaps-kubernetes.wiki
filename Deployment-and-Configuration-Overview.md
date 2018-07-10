@@ -1,1 +1,0 @@
-[[images/install-deploy-config-overview-1.png]]
