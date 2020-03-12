@@ -1,0 +1,1 @@
+Frequently asked question and tips for running kubernetes
